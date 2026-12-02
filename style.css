@@ -1,0 +1,260 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ABD2FA;
+}
+
+header {
+    background-color: #7692FF;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 25px;
+    border-radius: 0 40px 0 40px;
+    border-left: 10px solid #091540;
+    border-right: 10px solid #091540;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #ABD2FA;
+    font-weight: bold;
+    font-family: cursive;
+    font-size: 25px;
+    align-self: center;
+}
+nav ul li a:hover {
+    color: #ABD2FA;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+}
+
+button {
+    background-color: #ABD2FA;
+    color: #7692FF;
+    padding: 10px 12px;
+    font-size: bold;
+    font-family: cursive;
+    border-radius: 45%;
+    width: 150px;
+    font-size: 24px;
+}
+a button:hover{
+    background-color: #ABD2FA;
+}
+.logo img {
+    width: 120px;
+    border-radius: 120px;
+}
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    padding: 40px;
+    font-size: bold;
+    font-family: cursive;
+    color: #091540;
+}
+.left-hero img{
+    width: 360px;
+}
+
+.left-hero:hover {
+    transform: scale(1.1);
+    transition: all ease-in-out .3s;
+}
+
+.right-hero h1{
+    font-size: 56px;
+    background-image: linear-gradient(to right, #091540 , white);
+    padding: 12px 35px;
+    border-left: 16px solid #123F36;
+    border-radius: 0 0 0 30px;
+}
+
+#about{
+    background-color: #7692FF;
+    color: #ABD2FA;
+    font-family: cursive;
+    padding: 25px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.card {
+    background-color: #415fbf;
+    padding: 20px;
+    flex: 1;
+    border-radius: 15px;
+    margin: 20px;
+    min-width: 300px;
+    border-left: 20px solid #091540;
+    border-radius: 0px 0px 0px 40px;
+    box-shadow: 8px 8px 10px #091540;
+    flex-direction: column;
+}
+
+.card img {
+    width: 75%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: scale(0.8);
+    transition: all ease-in-out .8s;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.right h1 {
+    font-size: 62px;
+    background-image: linear-gradient(to right, 
+#C8B48A , #F4F0E2);
+    padding: 12px 35px;
+    border-left: 16px solid #091540;
+    border-radius: 0px 30px 0px 30px;
+    color: #415fbf;
+}
+
+.right h3 {
+  font-size: 31px;
+  color: #415fbf;
+}
+
+.right h5 {
+  font-size: 14.5px;
+  color: #415fbf;
+}
+/* ===== CONTACT: 2 columns ===== */
+  .contact {
+    display: flex;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+
+  .contact-info,
+  .contact-form {
+    flex: 1;
+  }
+
+  /* Left column */
+  .contact-info h2 {
+    color: black;
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    background: #F4F0E2;
+    padding: 12px;
+    border-radius: 25px;
+    border-left: 16px solid #091540;
+    font-family: cursive;
+  }
+
+  .contact-info p {
+    margin-bottom: 20px;
+    font-family: cursive;
+  }
+
+  .contact-info a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 12px;
+    padding: 8px 20px;
+    background: #F4F0E2;
+    color: #1f2a5c;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #1f2a5c;
+    border-radius: 30px;
+    font-family: cursive;
+  }
+
+  .contact-info a:hover {
+    background: #7fd8be;
+  }
+
+  /* Right column */
+  .contact-form {
+    background: #F4F0E2;
+    padding: 28px;
+    border: 2px solid #1f2a5c;
+    border-radius: 20px;
+    box-shadow: 8px 8px 0 #091540;
+    font-family: cursive;
+  }
+
+  .contact-form h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-family: cursive;
+    font-size: 16px;
+    border: 2px solid #1f2a5c;
+    border-radius: 10px;
+    background: #eaf2ff;
+  }
+
+  .contact-form button {
+    padding: 12px 28px;
+    font-family: cursive;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: #091540;
+    border: none;
+    border-radius: 0 12px 0 12px;
+    cursor: pointer;
+  }
+
+  .contact-form button:hover {
+    background: #ffc93c;
+    color: #1f2a5c;
+    border: 2px solid #450d0d;
+  }
+
+  /* ===== FOOTER: 1 column ===== */
+  .footer {
+    background: #091540;
+    color: #eaf2ff;
+    text-align: center;
+    padding: 40px 20px;
+  }
+.footer h3 {
+  color: #FCAD38;
+}
+  .footer h5 {
+    color: #eaf2ff;
+    margin-bottom: 10px;
+  }
